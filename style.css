@@ -1,0 +1,45 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* full black background */
+body {
+  height: 100vh;
+  background: #000;
+  color: darkred;
+  font-family: 'Metal Mania', cursive;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* center text */
+.container {
+  text-align: center;
+}
+
+/* main name */
+h1 {
+  font-size: 4.5rem;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: crimson;
+
+  text-shadow:
+    0 0 5px darkred,
+    0 0 15px crimson,
+    0 0 30px black;
+  margin-bottom: 20px;
+}
+
+/* subtitle */
+p {
+  font-size: 1.4rem;
+  letter-spacing: 3px;
+  color: #8b0000;
+  opacity: 0.9;
+}
